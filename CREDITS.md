@@ -18,12 +18,15 @@ Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0, https://creativecommo
   https://scp-wiki.wikidot.com/scp-131. The attribution page lists both authors as unknown.
 - SCP-035 (Possessive Mask): https://scp-wiki.wikidot.com/scp-035, written by Kain Pathos Crow.
 - SCP-096 (The "Shy Guy"): https://scp-wiki.wikidot.com/scp-096, written by Dr Dan.
-- SCP-106 (The Old Man, only the empty cage): https://scp-wiki.wikidot.com/scp-106, written by Dr Gears.
+- SCP-682 (Hard-to-Destroy Reptile): https://scp-wiki.wikidot.com/scp-682, written by Dr Gears and Epic Phail Spy.
+- SCP-106 (The Old Man): https://scp-wiki.wikidot.com/scp-106, written by Dr Gears.
 - SCP-999 (The Tickle Monster): https://scp-wiki.wikidot.com/scp-999, written by ProfSnider.
 - SCP-1162 (A Hole in the Wall): the article the game follows was removed from the wiki by its author, whose name we could not
   find; today https://scp-wiki.wikidot.com/scp-1162 is another article, by Rounderhouse, that is not used here.
   All these models are our own designs. For SCP-999 a picture sent by the project owner was looked at; its author is unknown.
 - SCP-610 (The Flesh that Hates): https://scp-wiki.wikidot.com/scp-610, written by NekoChris. The kinds A, B, T, S and H are ideas of the project owner, the models our own designs.
+
+The things of the collection (shirts, masks, suits) show these SCPs in our own designs.
 
 The authors of SCP-035, -096, -106, -610 and -999 were taken from credits in works that use these articles, not from the page
 histories of the wiki.
