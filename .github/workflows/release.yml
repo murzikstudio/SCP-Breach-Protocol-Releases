@@ -1,0 +1,29 @@
+# Turns the branch "upload" into a release. The branch holds files/ with the builds, VERSION, NOTES.md and SHA256SUMS.
+# The branch is deleted afterwards.
+name: Release
+on:
+  push:
+    branches: [upload]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: upload
+      - name: Check the files
+        run: cd files && sha256sum -c ../SHA256SUMS
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="$(tr -cd '0-9.' < VERSION)"
+          # a draft first: players must not see a release without its files
+          gh release create "v$version" files/* --repo "$GITHUB_REPOSITORY" --target "main" --title "SCP Breach Protocol $version" --notes-file NOTES.md --draft
+          gh release edit "v$version" --repo "$GITHUB_REPOSITORY" --draft=false --latest
+      - name: Remove the branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/upload"
