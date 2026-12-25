@@ -20,11 +20,21 @@ Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0, https://creativecommo
 - SCP-096 (The "Shy Guy"): https://scp-wiki.wikidot.com/scp-096, written by Dr Dan.
 - SCP-682 (Hard-to-Destroy Reptile): https://scp-wiki.wikidot.com/scp-682, written by Dr Gears and Epic Phail Spy.
 - SCP-106 (The Old Man): https://scp-wiki.wikidot.com/scp-106, written by Dr Gears.
+- SCP-409 (Contagious Crystal): https://scp-wiki.wikidot.com/scp-409, written by Dr Gears. The crystals and the people they
+  overgrow are our own designs; the photograph of the article was not used.
+- SCP-914 (The Clockworks): https://scp-wiki.wikidot.com/scp-914. We could not confirm the name of its author yet. The machine is
+  our own design after the text; the photographs of the article were not used.
+- SCP-457 (Burning Man): https://scp-wiki.wikidot.com/scp-457. We could not confirm the name of its author yet. The fire is
+  our own design on the body of our SCP-106.
+- SCP-079 (Old AI): https://scp-wiki.wikidot.com/scp-079. The wiki's attribution box lists its author as unknown. What it
+  says in the game was written for the game.
 - SCP-999 (The Tickle Monster): https://scp-wiki.wikidot.com/scp-999, written by ProfSnider.
 - SCP-1162 (A Hole in the Wall): the article the game follows was removed from the wiki by its author, whose name we could not
   find; today https://scp-wiki.wikidot.com/scp-1162 is another article, by Rounderhouse, that is not used here.
   All these models are our own designs. For SCP-999 a picture sent by the project owner was looked at; its author is unknown.
 - SCP-610 (The Flesh that Hates): https://scp-wiki.wikidot.com/scp-610, written by NekoChris. The kinds A, B, T, S and H are ideas of the project owner, the models our own designs.
+- Mobile Task Force Epsilon-11 "Nine-Tailed Fox": https://scp-wiki.wikidot.com/task-forces, the work of many authors of the wiki.
+  The uniform, the fox on the armbands and the clothes of the other classes are our own designs.
 
 The things of the collection (shirts, masks, suits) show these SCPs in our own designs.
 
@@ -50,7 +60,8 @@ of the SCP-610 mode are our zombies with a flesh shader, not copied from any pic
 
 - `game/ui/heart.png`: generated with ChatGPT by the project owner in the style of an old engraving; the white background was
   removed.
-- `game/audio/*.wav` are synthesised by `art/scripts/build_sounds.py`; no foreign recordings.
+- `game/audio/*.wav` are synthesised by `art/scripts/build_sounds.py` and the other `build_sounds_*.py`; no foreign recordings.
+- The music box at the New Year trees plays "Jingle Bells" (James Pierpont, 1857, public domain).
 
 ## Fonts
 
