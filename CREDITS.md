@@ -26,13 +26,19 @@ Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0, https://creativecommo
   our own design after the text; the photographs of the article were not used.
 - SCP-457 (Burning Man): https://scp-wiki.wikidot.com/scp-457. We could not confirm the name of its author yet. The fire is
   our own design on the body of our SCP-106.
+- SCP-017 (Shadow Person): https://scp-wiki.wikidot.com/scp-017. We could not confirm the name of its author yet. The figure and
+  the ultraviolet torch are our own designs after the text. The talismans are our own invention.
 - SCP-079 (Old AI): https://scp-wiki.wikidot.com/scp-079. The wiki's attribution box lists its author as unknown. What it
   says in the game was written for the game.
 - SCP-999 (The Tickle Monster): https://scp-wiki.wikidot.com/scp-999, written by ProfSnider.
 - SCP-1162 (A Hole in the Wall): the article the game follows was removed from the wiki by its author, whose name we could not
   find; today https://scp-wiki.wikidot.com/scp-1162 is another article, by Rounderhouse, that is not used here.
   All these models are our own designs. For SCP-999 a picture sent by the project owner was looked at; its author is unknown.
-- SCP-610 (The Flesh that Hates): https://scp-wiki.wikidot.com/scp-610, written by NekoChris. The kinds A, B, T, S and H are ideas of the project owner, the models our own designs.
+- SCP-3008 (A Perfectly Normal, Regular Old IKEA): https://scp-wiki.wikidot.com/scp-3008, written by Mortos. The shop of the game has
+  its own invented brand, "ВЕЧНЫЙ ДОМ"; its furniture, its staff and its music are our own designs. It has nothing to do with IKEA.
+- SCP-1499 (The Gas Mask): https://scp-wiki.wikidot.com/scp-1499, written by Trasknari. The mask, the shore and its dwellers are our
+  own designs; the picture of the article was not used.
+- SCP-610 (The Flesh that Hates): https://scp-wiki.wikidot.com/scp-610, written by NekoChris. The kinds A, B, T, J, S and H are ideas of the project owner, the models our own designs.
 - Mobile Task Force Epsilon-11 "Nine-Tailed Fox": https://scp-wiki.wikidot.com/task-forces, the work of many authors of the wiki.
   The uniform, the fox on the armbands and the clothes of the other classes are our own designs.
 
