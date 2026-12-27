@@ -36,6 +36,10 @@ Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0, https://creativecommo
   All these models are our own designs. For SCP-999 a picture sent by the project owner was looked at; its author is unknown.
 - SCP-3008 (A Perfectly Normal, Regular Old IKEA): https://scp-wiki.wikidot.com/scp-3008, written by Mortos. The shop of the game has
   its own invented brand, "ВЕЧНЫЙ ДОМ"; its furniture, its staff and its music are our own designs. It has nothing to do with IKEA.
+- SCP-217 (The Clockwork Virus): https://scp-wiki.wikidot.com/scp-217, written by Dr Gears. The machine in the chamber, the plates and
+  the people with wheels in them are our own designs.
+- SCP-714 (The Jaded Ring): https://scp-wiki.wikidot.com/scp-714, written by Arcalane. The model is our own design; a picture sent by the
+  project owner was looked at for its colour.
 - SCP-1499 (The Gas Mask): https://scp-wiki.wikidot.com/scp-1499, written by Trasknari. The mask, the shore and its dwellers are our
   own designs; the picture of the article was not used.
 - SCP-610 (The Flesh that Hates): https://scp-wiki.wikidot.com/scp-610, written by NekoChris. The kinds A, B, T, J, S and H are ideas of the project owner, the models our own designs.
