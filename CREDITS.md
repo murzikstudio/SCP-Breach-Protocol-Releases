@@ -55,13 +55,13 @@ The game and its builds are released under CC BY-SA 3.0 as well, as that licence
 
 Add every SCP used in the game here, with its author and a link to its page.
 
-## SCP-076, SCP-073 and Gaston
+## SCP-076, SCP-073 and SCP-082
 
 - SCP-076 ("Able"): https://scp-wiki.wikidot.com/scp-076, and SCP-073 ("Cain"): https://scp-wiki.wikidot.com/scp-073, both written by
   Kain Pathos Crow, gave the mode SCP-076 its name and its first idea. In the game Abel is modelled after a drawing by the project
   owner, his brother Cain after a description by them; their story and lines, the stone cube and the music were made for this game.
-- Gaston, the cook, is our own design. The first idea for him came from SCP-082 (https://scp-wiki.wikidot.com/scp-082); we could not
-  confirm the name of its author yet. No text or picture of these articles is in the game.
+- SCP-082, the cook, has his number and first idea from SCP-082 (https://scp-wiki.wikidot.com/scp-082); we could not confirm the name of its
+  author yet. His looks, his story and his lines are our own. No text or picture of these articles is in the game.
 - The task forces Nu-7, Epsilon-11 and Alpha-9 are named after those of the wiki; the uniforms are our own designs.
 
 ## SCP-173
