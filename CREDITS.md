@@ -53,7 +53,10 @@ Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0, https://creativecommo
   The uniform, the fox on the armbands and the clothes of the other classes are our own designs.
 
 - The documents of the archive retell pages of the wiki, the work of many authors: https://scp-wiki.wikidot.com/object-classes (the rule
-  of the box) and https://scp-wiki.wikidot.com/task-forces.
+  of the box) and https://scp-wiki.wikidot.com/task-forces. The other papers (`game/core/papers`) are our own texts; the ideas of the clearances and the
+  classes of the staff, the amnestics and the K-class scenarios come from https://scp-wiki.wikidot.com/security-clearance-levels,
+  https://scp-wiki.wikidot.com/updated-amnestics-guide and https://scp-wiki.wikidot.com/glossary-of-terms. A picture of a book page about the
+  clearances, sent by the project owner, was looked at for the black cards and the ladder of the classes. The short stories are our own.
 
 The things of the collection (shirts, masks, suits) show these SCPs in our own designs.
 
