@@ -76,6 +76,12 @@ Add every SCP used in the game here, with its author and a link to its page.
   author yet. His looks, his story and his lines are our own. No text or picture of these articles is in the game.
 - The task forces Nu-7, Epsilon-11 and Alpha-9 are named after those of the wiki; the uniforms are our own designs.
 
+## SCP-087
+
+- The mode "SCP-087" takes its number, the staircase without an end, the crying from below and the face without a mouth from "SCP-087" by
+  Zaeyde (https://scp-wiki.wikidot.com/scp-087). The rules, the staircase, the face, the sounds and all words in the game are our own; no text
+  or picture of the article is used.
+
 ## SCP-173
 
 The model is our own design based only on the text of the article "SCP-173" (CC BY-SA 3.0): concrete, rebar, spray paint.
