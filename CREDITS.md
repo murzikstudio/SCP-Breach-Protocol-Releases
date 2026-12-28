@@ -40,6 +40,10 @@ Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0, https://creativecommo
   the people with wheels in them are our own designs.
 - SCP-1048 (Builder Bear): https://scp-wiki.wikidot.com/scp-1048, written by trennerdios. The bear and the two of its copies that are in
   the game are our own designs; the picture of the article was not used.
+- SCP-966 (Sleep Killer): https://scp-wiki.wikidot.com/scp-966, written by Enma Ai. The model and the room with the waves are our own
+  designs; the picture of the article was not used.
+- SCP-4975 (Time's Up): https://scp-wiki.wikidot.com/scp-4975, written by Scented_Shadow. The model is our own design after a
+  description by the project owner; the picture of the article was not used.
 - SCP-714 (The Jaded Ring): https://scp-wiki.wikidot.com/scp-714, written by Arcalane. The model is our own design; a picture sent by the
   project owner was looked at for its colour.
 - SCP-1499 (The Gas Mask): https://scp-wiki.wikidot.com/scp-1499, written by Trasknari. The mask, the shore and its dwellers are our
@@ -47,6 +51,9 @@ Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0, https://creativecommo
 - SCP-610 (The Flesh that Hates): https://scp-wiki.wikidot.com/scp-610, written by NekoChris. The kinds A, B, T, J, S and H are ideas of the project owner, the models our own designs.
 - Mobile Task Force Epsilon-11 "Nine-Tailed Fox": https://scp-wiki.wikidot.com/task-forces, the work of many authors of the wiki.
   The uniform, the fox on the armbands and the clothes of the other classes are our own designs.
+
+- The documents of the archive retell pages of the wiki, the work of many authors: https://scp-wiki.wikidot.com/object-classes (the rule
+  of the box) and https://scp-wiki.wikidot.com/task-forces.
 
 The things of the collection (shirts, masks, suits) show these SCPs in our own designs.
 
