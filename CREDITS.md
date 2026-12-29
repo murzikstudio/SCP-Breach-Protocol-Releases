@@ -76,6 +76,11 @@ Add every SCP used in the game here, with its author and a link to its page.
   author yet. His looks, his story and his lines are our own. No text or picture of these articles is in the game.
 - The task forces Nu-7, Epsilon-11 and Alpha-9 are named after those of the wiki; the uniforms are our own designs.
 
+## SCP-2006
+
+- SCP-2006 ("Too Spooky") by weizhong: https://scp-wiki.wikidot.com/scp-2006. The model is our own; its costume follows the ape with the helmet
+  of the film "Robot Monster" (1953, Phil Tucker), whose picture the article shows. The sounds and all words in the game are our own.
+
 ## SCP-087
 
 - The mode "SCP-087" takes its number, the staircase without an end, the crying from below and the face without a mouth from "SCP-087" by
