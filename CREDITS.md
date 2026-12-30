@@ -44,6 +44,10 @@ Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0, https://creativecommo
   designs; the picture of the article was not used.
 - SCP-4975 (Time's Up): https://scp-wiki.wikidot.com/scp-4975, written by Scented_Shadow. The model is our own design after a
   description by the project owner; the picture of the article was not used.
+- SCP-1471 (MalO ver1.0.0): https://scp-wiki.wikidot.com/scp-1471, written by LurkD. The model, the phone and the icon of the app are our own
+  designs after the description in the text; the pictures of the article were not used. That it hits whoever waits too long is our own addition.
+- SCP-005 (Skeleton Key): https://scp-wiki.wikidot.com/scp-005, its author is not known to the wiki ("Unknown Author"). The key, the lock, the room
+  behind it and its music are our own designs; the picture of the article was not used.
 - SCP-714 (The Jaded Ring): https://scp-wiki.wikidot.com/scp-714, written by Arcalane. The model is our own design; a picture sent by the
   project owner was looked at for its colour.
 - SCP-1499 (The Gas Mask): https://scp-wiki.wikidot.com/scp-1499, written by Trasknari. The mask, the shore and its dwellers are our
